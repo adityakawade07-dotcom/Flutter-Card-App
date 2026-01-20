@@ -26,7 +26,7 @@ class MyWidget extends StatelessWidget {
               style: TextStyle(color: Colors.white, fontSize: 25),
             ),
             Text(
-              "adityakawade07@gmail.com",
+              "Flutter Developer",
               style: TextStyle(
                 color: Colors.white,
                 fontSize: 25,
